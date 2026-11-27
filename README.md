@@ -18,6 +18,12 @@ El caso de las carpetas `data/` (la organización de ejemplo «Taller Norte» y 
 - Un servidor de *Ollama* en marcha, con los modelos ya descargados (no se bajan en clase).
 - Las bibliotecas de `requirements.txt`.
 
+## Entorno de trabajo
+
+El repositorio incluye `.devcontainer/` para **GitHub Codespaces** y para [contenedores de desarrollo](https://containers.dev/) de *Visual Studio Code*, con *Python* 3.12 y las dependencias de `requirements.txt`. *Jupyter* corre dentro del contenedor. No se usa una máquina virtual.
+
+*Ollama* no se instala dentro del contenedor: hay que tenerlo en el anfitrión (en *VS Code* local el contenedor usa `host.docker.internal:11434`) o, en *Codespaces*, apuntar `OLLAMA_HOST` a un servidor alcanzable (secreto de Codespaces o archivo `.env`, que no se confirma).
+
 ## Preparación
 
 ```bash
