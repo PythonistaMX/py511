@@ -21,7 +21,8 @@ INSTRUCCION = (
     "o NO CONSTA. Usa únicamente el fragmento de documento que se te entrega. "
     "Si el fragmento no permite decidir, responde NO CONSTA. "
     "Devuelve solo un JSON con las claves clasificacion, plazo y justificacion. "
-    "El plazo es el que cite el documento, o nulo si no aparece."
+    "En plazo escribe el lapso de tiempo que cite el fragmento; "
+    "si no cita ninguno, usa el valor null de JSON."
 )
 
 

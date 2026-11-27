@@ -23,13 +23,16 @@ class Clasificacion(str, Enum):
 class Respuesta(BaseModel):
     """Salida del módulo ``responder()``."""
 
+    justificacion: str = Field(
+        min_length=1,
+        description="Breve justificación apoyada en el texto consultado.",
+    )
     clasificacion: Clasificacion = Field(
         description="PERMITIDO, PROHIBIDO o NO CONSTA, según el documento consultado."
     )
     plazo: str | None = Field(
-        default=None,
-        description="Plazo citado en el documento, si existe; en caso contrario, nulo.",
-    )
-    justificacion: str = Field(
-        description="Breve justificación apoyada en el texto consultado."
+        description=(
+            "Lapso de tiempo que el documento fija para la solicitud "
+            "(por ejemplo, «cinco días hábiles»); null si el documento no fija ninguno."
+        ),
     )
