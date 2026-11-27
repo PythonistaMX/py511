@@ -1,0 +1,10 @@
+# Versiones verificadas el 27-nov-2026 (America/Mexico_City).
+# Fuentes: https://pypi.org/pypi/<paquete>/json y, para Ollama, https://github.com/ollama/ollama/releases/tag/v0.40.18
+ollama==0.6.3
+httpx==0.29.0
+pydantic==2.14.4
+numpy==2.5.5
+openai==3.60.0
+jupyterlab==4.6.6
+ipykernel==7.4.0
+python-dotenv==1.2.4
