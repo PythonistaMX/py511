@@ -8,7 +8,7 @@ Esta obra está bajo una [Licencia Creative Commons Atribución 4.0 Internaciona
 
 ## Qué se construye
 
-Siete *notebooks* (00 a 06) que recorren, en este orden, la prueba del servidor, un cliente HTTP de la API de Ollama, la librería oficial `ollama-python`, una salida JSON validada, una llamada a herramientas de una ronda, una búsqueda por *embeddings* en memoria y el módulo integrador `responder(pregunta) -> Respuesta`.
+Siete *notebooks* (00 a 06) que recorren, en este orden, la prueba del servidor, un cliente HTTP de la API de Ollama, la biblioteca oficial `ollama-python`, una salida JSON validada, una llamada a herramientas de una ronda, una búsqueda por *embeddings* en memoria y el módulo integrador `responder(pregunta) -> Respuesta`.
 
 El caso de las carpetas `data/` (la organización de ejemplo «Taller Norte» y sus tres documentos) **no es el objetivo del taller**. Une los ejemplos. Cada técnica se presenta primero de forma general, se aplica después a esos documentos y se cierra con una nota sobre cómo usarla en otros dominios. Para cambiar de dominio basta con sustituir el contenido de `data/` y, si acaso, el esquema de `asistente/salida.py`.
 
@@ -49,7 +49,7 @@ Consultadas el **27-nov-2026** (America/Mexico_City).
 | Componente | Versión | Fuente |
 | --- | --- | --- |
 | Ollama (servidor) | v0.40.18 (publicada el 24-nov-2026) | https://github.com/ollama/ollama/releases/tag/v0.40.18 |
-| `ollama` (librería de Python) | 0.6.3 | https://pypi.org/pypi/ollama/json |
+| `ollama` (biblioteca de Python) | 0.6.3 | https://pypi.org/pypi/ollama/json |
 | `httpx` | 0.29.0 | https://pypi.org/pypi/httpx/json |
 | `pydantic` | 2.14.4 | https://pypi.org/pypi/pydantic/json |
 | `numpy` | 2.5.5 | https://pypi.org/pypi/numpy/json |
@@ -58,7 +58,7 @@ Consultadas el **27-nov-2026** (America/Mexico_City).
 | `ipykernel` | 7.4.0 | https://pypi.org/pypi/ipykernel/json |
 | `python-dotenv` | 1.2.4 | https://pypi.org/pypi/python-dotenv/json |
 
-Documentación de la API de *Ollama* consultada el 27-nov-2026: https://docs.ollama.com/api y https://github.com/ollama/ollama/blob/main/docs/api.md. Documentación de la librería: https://github.com/ollama/ollama-python.
+Documentación de la API de *Ollama* consultada el 27-nov-2026: https://docs.ollama.com/api y https://github.com/ollama/ollama/blob/main/docs/api.md. Documentación de la biblioteca: https://github.com/ollama/ollama-python.
 
 ## Modelos del taller
 
@@ -77,7 +77,7 @@ Si en otro equipo `qwen3:1.7b` no ofreciera herramientas o salida estructurada, 
 | --- | --- |
 | `00_prueba_minima_del_servidor.ipynb` | Prueba mínima del servidor y fijación de los modelos |
 | `01_api_http_nativa.ipynb` | Cliente HTTP de la API: chat, flujo y tokens por segundo |
-| `02_libreria_ollama_python.ipynb` | Librería oficial, semilla y tabla de clientes |
+| `02_biblioteca_ollama_python.ipynb` | Biblioteca oficial, semilla y tabla de clientes |
 | `03_salida_estructurada.ipynb` | Salida JSON validada con un esquema |
 | `04_llamada_a_herramientas.ipynb` | Función de una ronda para consultar una sección |
 | `05_embeddings_y_busqueda_semantica.ipynb` | *Embeddings* y búsqueda en memoria |
@@ -112,4 +112,4 @@ python -m unittest discover -s tests -v
 
 ## Qué no entra en esta compacta
 
-No se usa `AsyncClient` ni se exige `asyncio` como prerrequisito. Quedan fuera de las sesiones de clase la gestión avanzada de modelos y el *Modelfile*, la entrada con imágenes y las librerías de orquestación. Esas ampliaciones pertenecen a una edición más larga, no a este taller de 8 horas.
+No se usa `AsyncClient` ni se exige `asyncio` como prerrequisito. Quedan fuera de las sesiones de clase la gestión avanzada de modelos y el *Modelfile*, la entrada con imágenes y las bibliotecas de orquestación. Esas ampliaciones pertenecen a una edición más larga, no a este taller de 8 horas.
