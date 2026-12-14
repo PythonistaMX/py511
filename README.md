@@ -1,4 +1,4 @@
-# py511 · Ollama programático con Python
+# py551 · Ollama programático con Python
 
 Taller compacto de 8 horas. En 8 horas escribes un módulo en Python que, con un modelo local en Ollama, clasifica una solicitud, consulta el documento pertinente y devuelve una respuesta validada.
 
