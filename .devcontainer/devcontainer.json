@@ -1,5 +1,5 @@
 {
-  "name": "py511 · Ollama programático con Python (Pythonista)",
+  "name": "py551 · Ollama programático con Python (Pythonista)",
   "build": {
     "dockerfile": "Dockerfile"
   },
